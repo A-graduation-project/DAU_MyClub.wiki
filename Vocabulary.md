@@ -1,6 +1,6 @@
 ### Port Forwarding & AWS
 - Port Forwarding ; 외부 IP(도메인 등)를 통해 접속한 클라이언트가 특정 포트를 통하여 요청 시, 내부 IP로 보내 처리하는 것  
- = 노트북과 공유기 사이에 길을 만들고 이정표를 달아주는 것
+ -> ex) 노트북과 공유기 사이에 길을 만들고 이정표를 달아주는 것
 - AWS ; Amazon Web Service  
  매번 port forwarding을 위한 설정이 번거롭고 복잡하기에 아마존에서 제공하는 web service 중 cloud computing service를 이용할 것
 
