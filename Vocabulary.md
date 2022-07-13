@@ -11,7 +11,7 @@
   - ssh ; 네트워크 상 다른 컴퓨터에 로그인 혹은 원격 시스템에서 사용하는 protocol
   - ftp ; 파일 전송 protocol
   - sftp ; ftp + 보안
-- IP & Port  
+- IP & Port
   - IP ; 위도, 경도(숫자 주소)
   - 도메인 ; 도로명 주소(쉬운 주소)
   - Port ; 직원용 문(Port), 손님용 문(Port) 등 용도에 따라 다른 Port가 존재  
